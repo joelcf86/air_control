@@ -77,8 +77,8 @@ sdkconfig.defaults
 ```
 
 Los PNG originales del copo (`copo-de-nieve-Azul.png`, `copo-de-nieve-Gris.png`)
-se convierten a C con `/tmp/opencode/gen_snow_icons.py` (ImageMagick: recorte del
-contenido + resize Lanczos + centrado a 96x96).
+se convierten a datos de píxeles ARGB8888 de 96x96 para `main/snow.c`
+(recorte del contenido + resize Lanczos + centrado).
 
 ## Notas de implementación
 
