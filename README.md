@@ -1,7 +1,8 @@
 # Air Control
 
-Controlador de termostato (estilo Honeywell TC300) para la placa **JC3248W535**
-(ESP32-S3 + panel AXS15231B QSPI 320x480) usando **ESP-IDF + LVGL 9.5**.
+Controlador para **aire lavado** basado en un termostato comercial, adaptado para
+la placa **JC3248W535** (ESP32-S3 + panel AXS15231B QSPI 320x480) usando
+**ESP-IDF + LVGL 9.5**.
 
 ## Características
 
